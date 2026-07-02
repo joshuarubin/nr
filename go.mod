@@ -1,6 +1,8 @@
 module jrubin.io/nr
 
+go 1.26.1
+
 require (
-	golang.org/x/net v0.0.0-20180921000356-2f5d2388922f
-	golang.org/x/text v0.3.0
+	golang.org/x/net v0.55.0
+	golang.org/x/text v0.37.0
 )
